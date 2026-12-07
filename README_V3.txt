@@ -1,0 +1,1 @@
+V3: sumber musik YouTube diganti ke https://www.youtube.com/embed/TACRmufLfko?si=TORWwX4aDHUpmH6s. Volume awal 10%, kontrol 0–30%, repeat aktif. Musik membutuhkan internet. Materi dan aset tidak diubah. Ekstrak semua file sebelum membuka index.html.

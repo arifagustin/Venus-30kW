@@ -1,0 +1,1 @@
+Extract all. Open index.html in Chrome/Edge. Keep assets folder beside index.html. Offline. Training summary based on Venus 30 Technical Manual V1.0.0 (revision history); actual unit and official instructions prevail.

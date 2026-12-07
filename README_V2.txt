@@ -1,0 +1,1 @@
+Buka index.html di Chrome setelah ekstrak semua file. Materi offline; musik YouTube butuh internet. Klik Musik, lalu Play (volume 10%). Jika embed gagal saat file lokal, gunakan link YouTube atau jalankan folder melalui web server lokal (contoh python -m http.server 8000, buka http://localhost:8000). Seluruh gambar asli dipertahankan.
